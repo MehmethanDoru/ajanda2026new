@@ -1,0 +1,22 @@
+{
+  "name": "2026 Dijital Ajanda",
+  "short_name": "Ajanda 2026",
+  "description": "2026 yılı için tasarlanmış modern bir dijital ajanda.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1c1917",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

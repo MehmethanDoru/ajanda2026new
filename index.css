@@ -1,0 +1,83 @@
+.strike-drawn {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+}
+
+.strike-drawn::after {
+    content: "";
+    position: absolute;
+    left: -4px;
+    right: -4px;
+    top: 50%;
+    height: 6px;
+    background-image: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 10" preserveAspectRatio="none"><path d="M0,5 Q25,2 50,5 T100,5 M0,6 Q25,3 50,6 T100,6" stroke="%23ff1e1e" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.8"/></svg>');
+    background-size: 100% 100%;
+    transform: translateY(-50%) rotate(-1.5deg);
+    pointer-events: none;
+}
+
+[contenteditable]:empty:before {
+    content: attr(data-placeholder);
+    color: #94a3b8;
+    cursor: text;
+    pointer-events: none;
+    position: absolute;
+}
+
+/* Notebook Tabs */
+.notebook-tabs {
+    position: absolute;
+    right: -42px;
+    top: 60px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    z-index: 5;
+}
+
+.notebook-tab {
+    width: 40px;
+    height: 50px;
+    border-radius: 0 8px 8px 0;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    writing-mode: vertical-rl;
+    text-orientation: mixed;
+    font-size: 10px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+    transition: all 0.2s ease-in-out;
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transform-origin: left center;
+}
+
+.notebook-tab:hover {
+    width: 45px;
+    padding-left: 5px;
+}
+
+.notebook-tab.active {
+    width: 55px;
+    z-index: 10;
+    box-shadow: 4px 2px 8px rgba(0, 0, 0, 0.2);
+    filter: brightness(1.1);
+}
+
+.page-container {
+    transition: none;
+    /* Removed animation */
+}
+
+/* Index/Filter Styles */
+.index-item {
+    transition: all 0.2s ease;
+}
+
+.index-item:hover {
+    background-color: #f8fafc;
+    transform: translateX(4px);
+}
